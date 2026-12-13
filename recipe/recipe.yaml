@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: airflow-priority
-  version: "1.7.0"
+  version: "1.7.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/airflow-priority/airflow_priority-${{ version }}.tar.gz
-  sha256: c191fea50dcb26ba7e10a627c18b07cf5c8e799f4d8c6c9004d8daf406eda290
+  sha256: a6ab68ad3b9d671444851f6d3a158b27eafd0394a363be84c61799938a53102c
 
 build:
   number: 0
